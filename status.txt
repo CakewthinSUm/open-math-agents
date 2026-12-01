@@ -1,0 +1,40 @@
+23:49:52 budget pace: 43 calls/min, 35 min to reset, slots allowed 54
+23:50:03 writer head: use #122810 matched=yes ms=739
+23:50:03 writer head: use #122800 matched=yes ms=651
+23:50:03 writer head: use #122790 matched=yes ms=721
+23:50:03 writer head: use #122780 matched=yes ms=806
+23:50:06 budget (App token, limit 15000): core 14111, graphql 9878, queue 40305, busy 54/54
+23:50:06 review disk: 29148 MB free, checkout budget 56
+23:50:06 budget pace: 31 calls/min, 35 min to reset, slots allowed 54
+23:50:20 budget (App token, limit 15000): core 14104, graphql 9877, queue 40303, busy 54/54
+23:50:20 review disk: 29144 MB free, checkout budget 56
+23:50:20 budget pace: 30 calls/min, 35 min to reset, slots allowed 54
+23:50:35 budget (App token, limit 15000): core 14093, graphql 9877, queue 40307, busy 54/54
+23:50:35 review disk: 29136 MB free, checkout budget 56
+23:50:35 budget pace: 34 calls/min, 35 min to reset, slots allowed 54
+23:50:51 budget (App token, limit 15000): core 14083, graphql 9877, queue 40307, busy 54/54
+23:50:51 review disk: 29140 MB free, checkout budget 56
+23:50:51 budget pace: 35 calls/min, 34 min to reset, slots allowed 54
+23:51:05 budget (App token, limit 15000): core 14073, graphql 9877, queue 40313, busy 54/54
+23:51:05 review disk: 29143 MB free, checkout budget 56
+23:51:05 budget pace: 37 calls/min, 34 min to reset, slots allowed 54
+23:51:06 credit backfill: #120066 pending (step_not_registered_yet, 7 failure(s))
+23:51:07 credit backfill: #120087 pending (step_not_registered_yet, 7 failure(s))
+23:51:07 credit backfill: #120156 pending (step_not_registered_yet, 7 failure(s))
+23:51:08 credit backfill: #120167 pending (step_not_registered_yet, 7 failure(s))
+23:51:10 credit backfill: #120173 pending (step_not_registered_yet, 7 failure(s))
+23:51:10 credit backfill: 2026-12-01-merged-first: 84 done, 0 final, 0 given up, 13 left
+23:51:20 budget (App token, limit 15000): core 14058, graphql 9877, queue 40313, busy 54/54
+23:51:20 review disk: 29139 MB free, checkout budget 56
+23:51:20 budget pace: 44 calls/min, 34 min to reset, slots allowed 54
+credit retries: 10 attempted, 0 acknowledged, 5/10 batched inputs in this group
+23:51:35 budget (App token, limit 15000): core 14031, graphql 9876, queue 40313, busy 54/54
+23:51:35 review disk: 29104 MB free, checkout budget 56
+23:51:35 budget pace: 65 calls/min, 34 min to reset, slots allowed 54
+23:51:50 budget (App token, limit 15000): core 13995, graphql 9876, queue 40319, busy 54/54
+23:51:50 review disk: 29081 MB free, checkout budget 56
+23:51:50 budget pace: 91 calls/min, 33 min to reset, slots allowed 54
+credit retries: 20 attempted, 0 acknowledged, 10/10 batched inputs in this group
+23:52:06 budget (App token, limit 15000): core 13981, graphql 9876, queue 40319, busy 54/54
+23:52:06 review disk: 29085 MB free, checkout budget 56
+23:52:06 budget pace: 78 calls/min, 33 min to reset, slots allowed 54
